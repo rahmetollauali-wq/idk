@@ -1,17 +1,17 @@
-/* Базовые переменные и модель коробки */
+
 :root {
     box-sizing: border-box;
     font-size: 16px;
 }
 
-/* Сброс отступов и наследование box-sizing */
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: inherit;
 }
 
-/* Общие стили страницы */
+
 body {
     font-family: Arial, sans-serif;
     line-height: 1.5;
@@ -20,7 +20,7 @@ body {
     min-height: 100vh;
 }
 
-/* Шапка сайта */
+
 .site-header {
     background-color: #333;
     color: #fff;
@@ -32,21 +32,21 @@ body {
     gap: 1rem;
 }
 
-/* Логотип */
+
 .logo {
     font-size: 1.25rem; /* 1.25 * root font-size (16px) = 20px */
     font-weight: 700;
     letter-spacing: 0.5px;
 }
 
-/* Меню навигации */
+
 .nav-menu {
     display: flex;
     gap: 1rem;
     align-items: center;
 }
 
-/* Ссылки в меню */
+
 .nav-menu a {
     color: inherit;
     text-decoration: none;
@@ -56,7 +56,7 @@ body {
     transition: background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
 }
 
-/* Ховер и фокус */
+
 .nav-menu a:hover,
 .nav-menu a:focus {
     background-color: rgba(255, 152, 0, 0.12);
@@ -64,7 +64,7 @@ body {
     transform: translateY(-1px);
 }
 
-/* Основной контент (для визуального примера) */
+
 main {
     padding: 2rem;
     max-width: 980px;
@@ -74,18 +74,18 @@ main {
     box-shadow: 0 6px 18px rgba(20,20,20,0.03);
 }
 
-/* Заголовок страницы */
+
 h1 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
 }
 
-/* Параграфы */
+
 p {
     color: #444;
 }
 
-/* Адаптив: на узких экранах меню становится колонкой */
+
 @media (max-width: 680px) {
     .site-header {
         flex-direction: column;
@@ -108,4 +108,27 @@ p {
         padding: 0.5rem 0.8rem;
         font-size: 0.95rem;
     }
+}
+.site-footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 1rem 2rem;
+    margin-top: 2rem;
+}
+
+.site-footer p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.footer-nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ff9800;
 }
